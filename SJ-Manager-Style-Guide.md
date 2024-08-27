@@ -36,7 +36,7 @@
 * Avoid negations, prefer affirmative sentences
 
 # Empty states
-* Remember about them
+* Remember them
 * Instruct people, what to do, so they can fill the screen
 * Maybe provide some default data
 * Make them interactive and attractive. Add illustrations
