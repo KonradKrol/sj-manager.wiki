@@ -36,7 +36,16 @@
 * Avoid negations, prefer affirmative sentences
 
 # Empty states
-* Remember them
+* Keep them in mind
 * Instruct people, what to do, so they can fill the screen
 * Maybe provide some default data
 * Make them interactive and attractive. Add illustrations
+
+# Buttons
+* What the button do?
+* Avoid avoid the first person singulars (if you decided for it, don't suggest any user's emotions)
+* Don't use emotes and exclamations
+* Redirecting buttons should tell where they redirect to
+
+# Additional tips
+* It is good sometimes to read aloud a fragment of the interface
